@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy policy · Noldan Video Agents</title><meta name="description" content="How Noldan Video Agents handles Google and YouTube data.">
+<style>
+:root{--bg:#fffdf5;--ink:#17150f;--soft:#5b564a;--accent:#ff8a5b;--line:#e6e0cf}
+@media(prefers-color-scheme:dark){:root{--bg:#17150f;--ink:#fffdf5;--soft:#b9b3a3;--line:#38342a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:42rem;margin:0 auto;padding:3.5rem 1.25rem 5rem}
+h1{font-size:clamp(2rem,7vw,2.9rem);line-height:1.12;margin:0 0 1rem;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:1.25rem;margin:2.4rem 0 .5rem}p,ul{margin:0 0 1rem}ul{padding-left:1.2rem}li{margin:.35rem 0}
+a{color:inherit;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px}
+.bar{width:3.5rem;height:.5rem;background:var(--accent);margin-bottom:1.75rem}.soft{color:var(--soft)}
+footer{margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--line);color:var(--soft);font-size:.95rem}</style></head><body><main><div class="bar"></div>
+<h1>Privacy policy</h1>
+<p class="soft">Noldan Video Agents · Last updated 26 December 2026</p>
+<p>Noldan Video Agents is a private tool. Its owner uses it to upload videos to YouTube channels that they manage. It uses YouTube API Services.</p>
+<h2>Data it accesses</h2>
+<p>When the owner connects a channel through Google sign-in, the tool receives permission to:</p>
+<ul><li><strong>Upload videos</strong> (<code>youtube.upload</code>): it sends the video file, title, description, tags and settings.</li>
+<li><strong>Read channel details</strong> (<code>youtube.readonly</code>): it reads the channel's name, only to confirm that the right channel is connected.</li></ul>
+<p>It does not collect data about viewers, subscribers or visitors to this website.</p>
+<h2>What it stores</h2>
+<ul><li>The access permission (refresh token) that Google issues, in a protected file on the owner's server.</li>
+<li>For each upload: the video's title, its YouTube ID and link, the time and the result.</li></ul>
+<h2>Sharing</h2>
+<p>Data received from Google is not sold, not used for advertising and not used to train AI models. Upload results and links are sent to the owner in a private Telegram chat. Nothing else received from Google is shared.</p>
+<p>The use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>Removing access and deleting data</h2>
+<p>Access can be removed at any time on the <a href="https://myaccount.google.com/permissions">Google account permissions page</a>. The tool can then no longer upload to the channel. The owner can delete the stored token and upload records from the server at any time.</p>
+<h2>YouTube and Google terms</h2>
+<p>Use of YouTube through this tool is covered by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="https://github.com/anmusulmanov-dev/noldan-videos/issues">open an issue on GitHub</a>.</p>
+<footer><a href="index.html">About Noldan Video Agents</a></footer>
+</main></body></html>
